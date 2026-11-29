@@ -38,6 +38,12 @@ A self-hosted Discord bot for collecting and managing community game recommendat
 | `CREATOR_NAME` | No | `Gacek` | Name displayed in the `/recommend` command description. |
 | `DB_PATH` | No | `data/recommendations.db` | Path to the SQLite database file. |
 
+## Planned Features
+
+* **User Vote Management:** Allow users to view, edit, or withdraw their own game recommendations and descriptions.
+* **Statistics & Graphs:** Leaderboards for top recommended games, community stats, and generated visual charts directly in Discord.
+* **And MORE!**
+
 ## Setup & Deployment
 
 ### Option 1: Docker / Portainer (Recommended)
