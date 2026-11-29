@@ -5,7 +5,7 @@ A self-hosted Discord bot for collecting and managing community game recommendat
 ## Features
 
 * **IGDB Integration:** Automatically fetches game titles, summaries, high-res cover art, and store links across **Steam**, **Epic Games**, **Xbox (PC)**, **GOG**, and **Itch.io**.
-* **Interactive Recommendations:** Users submit games via `/recommend` (or click the **👍 Also Recommend** button on any game post) with an optional description.
+* **Interactive Recommendations:** Users submit games via `/recommend` (or click the **`👍 Also Recommend`** button on any game post) with an optional description.
 * **Duplicate Prevention:** Configurable per-user duplicate check so one user doesn't inflate a game's recommendation count.
 * **Admin Controls (`⚙️` & `/manage`):**
   * View all user recommendations and notes for a game (automatically paginated for long lists).
