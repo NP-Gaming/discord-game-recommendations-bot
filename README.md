@@ -23,6 +23,7 @@ A self-hosted Discord bot for collecting and managing community game recommendat
 | `/recommend` | `/odporucit` | Everyone | Submit a game recommendation by selecting a store and pasting its link. |
 | `/manage list` | `/sprava zoznam` | Administrator | List all games in the database with their ID, status, and recommendation count. |
 | `/manage game <id>` | `/sprava hra <id>` | Administrator | Open the admin menu for a specific game by its ID. |
+| `/help` | `/help` | Everyone | Link to the bot's documentation on GitHub. |
 
 ## Environment Variables
 
