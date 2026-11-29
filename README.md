@@ -13,8 +13,8 @@ A self-hosted Discord bot for collecting and managing community game recommendat
   * **Ignore** games for 3, 6, or 12 months (removes the public post while preserving existing recommendations until the timer expires).
   * **Delete & Ban** games to remove the post/votes and block future submissions.
   * `/manage list` and `/manage game <id>` slash commands to manage all games in the database, including hidden or banned ones.
-* **Multi-Language Support:** Built-in English (`en`) and Slovak (`sk`) language packs, configured via environment variables. Database values remain strictly in English.
-* **SQLite Persistence:** Lightweight local database with automatic table creation and schema migration.
+* **Multi-Language Support:** Built-in English (`en`) and Slovak (`sk`) language packs, configured via environment variables.
+* **SQLite Database:** Lightweight local database with automatic table creation and schema migration.
 
 ## Commands
 
@@ -66,7 +66,6 @@ services:
       - ./data:/app/data
 ```
 
-
 *(In Portainer, replace `./data` with an absolute host path or a named Docker volume, and set your secrets under **Environment variables**.)*
 
 ### Option 2: Run Locally
@@ -77,15 +76,12 @@ pip install -r requirements.txt
 
 ```
 
-
 2. Create a `.env` file in the root directory with the environment variables listed above.
 3. Start the bot:
 ```bash
 python bot.py
 
 ```
-
-
 
 ## Discord Bot Permissions
 
