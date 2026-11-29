@@ -1,0 +1,16 @@
+services:
+  discord-bot:
+    image: game-recommendations-bot:latest
+    container_name: game-recommendations-bot
+    restart: unless-stopped
+    environment:
+      - DISCORD_BOT_TOKEN=${DISCORD_BOT_TOKEN}
+      - IGDB_CLIENT_ID=${IGDB_CLIENT_ID}
+      - IGDB_CLIENT_SECRET=${IGDB_CLIENT_SECRET}
+      - RECOMMENDATIONS_CHANNEL_ID=${RECOMMENDATIONS_CHANNEL_ID:-}
+      - ALLOW_DUPLICATE_RECOMMENDATIONS=${ALLOW_DUPLICATE_RECOMMENDATIONS:-false}
+      - LANGUAGE=${LANGUAGE:-en}
+      - CREATOR_NAME=${CREATOR_NAME:-user}
+      - DB_PATH=/app/data/recommendations.db
+    volumes:
+      - bot_data:/app/data
