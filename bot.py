@@ -606,6 +606,13 @@ async def recommend(
 ):
     await interaction.response.send_modal(ReccomendPopUp(source))
 
+@bot.tree.command(
+    name=lang.get("func_help_command"),
+    description=lang.get("func_help_description")
+)
+async def help_command(interaction: discord.Interaction):
+    await interaction.response.send_message(lang.get("help_text"), ephemeral=True)
+
 # ===== Run Bot =====
 
 bot.run(discord_bot_token)

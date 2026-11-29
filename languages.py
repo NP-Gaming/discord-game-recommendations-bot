@@ -1,6 +1,6 @@
 import os
 
-creator = os.getenv("CREATOR_NAME", "Gacek")
+creator = os.getenv("CREATOR_NAME", "user")
 
 lang_en = {
     # Misc
@@ -11,6 +11,10 @@ lang_en = {
     "processing"                    : "Processing...",
     "done"                          : "Done!",
     "admin_only"                    : "You need Administrator permissions to use this.",
+    # Help Command
+    "func_help_command"             : "help",
+    "func_help_description"         : "Link to the bot's documentation on GitHub.",
+    "help_text"                     : "You can find the documentation on GitHub: https://github.com/NP-Gaming/discord-game-recommendations-bot",
     # Recommend Function
     "func_recommend_command"        : "recommend",
     "func_recommend_description"    : f"Recommend a game for {creator} to play.",
@@ -74,6 +78,10 @@ lang_sk = {
     "processing"                    : "Spracúvam...",
     "done"                          : "Hotovo!",
     "admin_only"                    : "Na toto potrebuješ oprávnenia administrátora.",
+    # Help Command
+    "func_help_command"             : "help",
+    "func_help_description"         : "Odkaz na dokumentáciu bota na GitHube.",
+    "help_text"                     : "Dokumentáciu nájdeš na GitHube: https://github.com/NP-Gaming/discord-game-recommendations-bot",
     # Recommend Function
     "func_recommend_command"        : "odporucit",
     "func_recommend_description"    : f"Odporuč hru, ktorú si má {creator} zahrať.",
